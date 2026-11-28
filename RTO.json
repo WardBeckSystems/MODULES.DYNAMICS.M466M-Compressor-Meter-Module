@@ -7,66 +7,54 @@
  "verified": null,
  "derived": false,
  "variant_of": null,
- "pins": [
-  {
-   "pin": "9",
-   "signal": "COMP TIE   1",
-   "kind": "control",
-   "pair": "B3",
-   "polarity": "-",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M466M/M466M.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "10",
-   "signal": "COMP TIE   1",
-   "kind": "control",
-   "pair": "B3",
-   "polarity": "+",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M466M/M466M.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "11",
-   "signal": "COMP TIE   2",
-   "kind": "control",
-   "pair": "B4",
-   "polarity": "+",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M466M/M466M.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "12",
-   "signal": "VU METER",
-   "kind": "out",
-   "pair": "B2",
-   "polarity": "+",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M466M/M466M.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "13",
-   "signal": "VU METER",
-   "kind": "out",
-   "pair": "B2",
-   "polarity": "-",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M466M/M466M.rto144.json",
-   "page": 1
-  }
- ],
  "straps": [],
  "power": [],
  "sources": [
   "Engineering/RTO-144/M466M/M466M.rto144.json"
- ]
+ ],
+ "pins": [
+  {
+   "connector": "",
+   "pin": "9",
+   "signal": "COMP TIE - 1",
+   "kind": "out",
+   "port": "B3",
+   "polarity": "-"
+  },
+  {
+   "connector": "",
+   "pin": "10",
+   "signal": "COMP TIE - 1",
+   "kind": "out",
+   "port": "B3",
+   "polarity": "+"
+  },
+  {
+   "connector": "",
+   "pin": "11",
+   "signal": "COMP TIE - 2",
+   "kind": "out",
+   "port": "B4",
+   "polarity": "+"
+  },
+  {
+   "connector": "",
+   "pin": "12",
+   "signal": "VU Meter",
+   "kind": "out",
+   "port": "B2",
+   "polarity": "+"
+  },
+  {
+   "connector": "",
+   "pin": "13",
+   "signal": "VU Meter",
+   "kind": "out",
+   "port": "B2",
+   "polarity": "-"
+  }
+ ],
+ "built_from": {
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/RTO-144/M466M/M466M.rto144.json"
+ }
 }
