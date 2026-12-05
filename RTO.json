@@ -10,7 +10,7 @@
  "straps": [],
  "power": [],
  "sources": [
-  "Engineering/RTO-144/M466M/M466M.rto144.json"
+  "WBSps.ca/Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466M-Compressor-Meter-Module/PINOUTS/M466M.rto144.json"
  ],
  "pins": [
   {
@@ -55,6 +55,6 @@
   }
  ],
  "built_from": {
-  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/RTO-144/M466M/M466M.rto144.json"
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M466M-Compressor-Meter-Module/PINOUTS/M466M.rto144.json"
  }
 }
